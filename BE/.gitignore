@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+
+# Runtime data
+uploads/*
+!uploads/.gitkeep
+chroma_db/*
+!chroma_db/.gitkeep
+app.db
+*.sqlite3
+
+# Logs / OS
+*.log
+.DS_Store
+
+.claude/
